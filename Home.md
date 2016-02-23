@@ -8,7 +8,17 @@ Welcome to the csf-2016 wiki!
 * other/undecided/both (Naomi, Kai, Chris, Wyatt, Charlie) 
 * website at the end, to show off =) (Kai, Naomi, Topher)
 
-## List of things we should learn:
+## List of things we should learn (add stuff to this):
 * interfacing
 * inheritance
+
+## Other stuff we talked about in class today:
+* game of life
+* neural networks
+* robowar
+* testing
+* [http://opencog.org/](http://opencog.org/)
+* making an instrument, Arduino, Photon
+* Google cardboard, android games
+* theremins
 
