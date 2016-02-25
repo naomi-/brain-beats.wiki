@@ -8,6 +8,11 @@ Welcome to the csf-2016 wiki!
 * other/undecided/both (Chris, Wyatt) 
 * website at the end, to show off =) (Kai, Naomi, Topher)
 
+## Genetic Algorithm 
+* how to select fitness (measure brain waves (muse))
+* genetic algorithm outputs binary strings 
+* an interface that translates from our representation of a note and a length to midi format
+
 ## List of things we should learn (add stuff to this):
 * interfaces
 * inheritance
