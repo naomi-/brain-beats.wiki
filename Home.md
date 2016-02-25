@@ -9,8 +9,11 @@ Welcome to the csf-2016 wiki!
 * website at the end, to show off =) (Kai, Naomi, Topher)
 
 ## List of things we should learn (add stuff to this):
-* interfacing
+* interfaces
 * inheritance
+* polymorphism
+* threads
+* unit testing
 
 ## Other stuff we talked about in class today:
 * game of life
