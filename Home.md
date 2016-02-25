@@ -4,8 +4,8 @@ Welcome to the csf-2016 wiki!
 
 ## Our ideas for the project (and which people are wanting to work on what):
 * genetic algorithm that makes music (Ben, Matt, Stanley, Naomi, Charlie)
-* game (Topher, Davidson)
-* other/undecided/both (Naomi, Kai, Chris, Wyatt, Charlie) 
+* game (Topher, Davidson, Kai)
+* other/undecided/both (Chris, Wyatt) 
 * website at the end, to show off =) (Kai, Naomi, Topher)
 
 ## List of things we should learn (add stuff to this):
