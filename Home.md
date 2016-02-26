@@ -25,7 +25,7 @@ Welcome to the csf-2016 wiki!
 * threads
 * unit testing
 
-## Other stuff we talked about in class today:
+## Other stuff we talked about in class:
 * game of life
 * neural networks
 * robowar
