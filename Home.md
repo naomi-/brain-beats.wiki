@@ -18,13 +18,6 @@ Welcome to the csf-2016 wiki!
 * new note, rest, sustain (first two bits) note info is following four bits, rest and sustain just ignore it
 * (old idea) // 22 notes + rest, multiple sustains (2^5=32, 22 notes, 9 sustains, 1 rest)
 
-## List of things we should learn (add stuff to this):
-* interfaces
-* inheritance
-* polymorphism
-* threads
-* unit testing
-
 ## Other stuff we talked about in class:
 * game of life
 * neural networks
