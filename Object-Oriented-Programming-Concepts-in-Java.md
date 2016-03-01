@@ -37,3 +37,5 @@ The syntax for this would be:
 `class DiamondKite extends Kite {
   // New fields and methods for DiamondKite would go here
 }`
+
+## Interfaces
