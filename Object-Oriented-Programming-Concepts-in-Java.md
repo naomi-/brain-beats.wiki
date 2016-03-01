@@ -4,7 +4,6 @@ to write about:
 * exception handling
 * aggregation
 * polymorphism, types of polymorphism
-* inheritance (types of inheritance, (multilevel, hybrid, hierarchical, multiple))
 * static and dynamic binding in Java
 * static variables
 * inner classes
@@ -16,6 +15,7 @@ to write about:
 
 already written about:
 * encapsulation
+* inheritance
 
 ## Objects
 Objects are basically bundles of code, that often represent real-world objects.
