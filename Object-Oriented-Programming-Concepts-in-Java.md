@@ -1,10 +1,10 @@
 # All the things.
+to write about:
 * method overloading vs overriding
 * exception handling
 * aggregation
 * polymorphism, types of polymorphism
 * inheritance (types of inheritance, (multilevel, hybrid, hierarchical, multiple))
-* encapsulation
 * static and dynamic binding in Java
 * static variables
 * inner classes
@@ -14,8 +14,26 @@
 * threads
 * unit testing
 
+already written about:
+* encapsulation
+
 ## Objects
 Objects are basically bundles of code, that often represent real-world objects.
 
+A real-world example of an object would be a book. Objects have both state and behavior. The state of a book might include its title, its color, its weight, its genre, whether its open or closed. Its behavior might include opening multi-dimensional portals, or being read. 
+
+Objects can also be inside of other objects.
+
+Software objects store their states in fields, or variables, and their behavior in methods, or functions. Methods operate on objects and are the main way that objects communicate with each other. "Hiding internal state and requiring all interaction to be performed through an object's methods is known as **data encapsulation**" (http://docs.oracle.com/javase/tutorial/java/concepts/object.html)
+
 ## Classes
 Classes are the blueprints that objects are created from. For example, you could have a class of objects known as kites, and then you could have your own specific kite, which would be an instance of that class of objects, and would be created from the kite class (the blueprint of a kite). Classes usually have fields, which represent the object's state, and methods.
+
+## Inheritance
+Inheritance is where classes can inherit states and behaviors from other classes. So, in our kite example, you could have a **superclass** called Kite which would have several **subclasses** representing different types of kites, such as SledKite, DiamondKite, BarnDoorKite and SodeKite. They would all share common states and properties inherited from Kite, which makes sense since they are all kites, but they would also each have their own additional properties specific to themselves. 
+
+The syntax for this would be:
+
+`class DiamondKite extends Kite {
+  // New fields and methods for DiamondKite would go here
+}`
