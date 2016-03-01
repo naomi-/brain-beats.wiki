@@ -38,4 +38,19 @@ The syntax for this would be:
   // New fields and methods for DiamondKite would go here
 }`
 
+## Polymorphism
+
+Notes about polymorphism go here.
+
 ## Interfaces
+
+Notes about interfaces go here.
+
+## Protection levels (when and why to use different levels):
+### Public
+### Private
+### Protected
+
+## Threads
+
+
