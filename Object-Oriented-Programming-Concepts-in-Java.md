@@ -52,7 +52,7 @@ An interface is a construct that represents a common supertype between several c
 
 `
 public interface Classname {
-    ... 
+\n    ... 
 }
 `
 
