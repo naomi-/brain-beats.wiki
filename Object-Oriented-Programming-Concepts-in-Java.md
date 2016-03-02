@@ -44,7 +44,14 @@ Notes about polymorphism go here.
 
 ## Interfaces
 
-Notes about interfaces go here.
+An interface is a construct that represents a common supertype between several classes without code sharing. Classes can be treated similarly using interfacing.
+
+It looks like a class but contains method headers without bodies. The class promises to provide implementations of all the methods found in the interface. Classes that implement an interface form an "is a" relationship. 
+
+An interface allows for polymorphic code to be written since it will handle objects from any class that implements it. 
+
+Examples:
+ 
 
 ## Protection levels (when and why to use different levels):
 ### Public
