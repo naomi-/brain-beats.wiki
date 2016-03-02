@@ -35,7 +35,7 @@ Inheritance is where classes can inherit states and behaviors from other classes
 The syntax for this would be:
 
 `class DiamondKite extends Kite {
-  // New fields and methods for DiamondKite would go here
+   // New fields and methods for DiamondKite would go here
 }`
 
 ## Polymorphism
@@ -52,7 +52,7 @@ An interface is a construct that represents a common supertype between several c
 
 `
 public interface Classname {
-   ... 
+    ... 
 }
 `
 
