@@ -46,6 +46,8 @@ Notes about polymorphism go here.
 
 ## Interfaces
 
+Interfaces provide a "promise".
+
 An interface is a construct that represents a common supertype between several classes without code sharing. Classes can be treated similarly using interfacing. It looks like a class but contains method headers without bodies. The methods of an interface are called **abstract methods** because only their name, type, and protection level are declared. We don't specify _how_ they will be implemented.
 
 The class promises to provide implementations of all the methods found in the interface. Classes that implement an interface form an **"is a" relationship**. An interface allows for polymorphic code to be written since it will handle objects from any class that implements it. An interface class cannot be instantiated.
