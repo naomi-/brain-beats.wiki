@@ -15,11 +15,11 @@ Welcome to the csf-2016 wiki!
 * getting info from the muse device and converting it into a fitness value for the genetic algorithm
 * the user interface for the whole thing (if we have time?) (we could have something that prints out the data (song, fitness value)) and maybe something to visualize it? (or something that would allow for adjustments (to the goals/fitness values, key, parameters for genetic algorithms)
 
-**Important**
+**Important:**
 * population size = 32
 * individual = 389 bits (16 sixteenth notes * 6 bits per note * 4 measures) + 5 (header to set the scale)
 
-**What happens**
+**What happens:**
 * randomly generates a first generation
 * listen to the generation, record data from headset 
 * parses data into 32 separate things for each of the individual songs
