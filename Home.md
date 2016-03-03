@@ -19,8 +19,8 @@ population size = 32
 individual = 389 bits (16 sixteenth notes * 6 bits per note * 4 measures) + 5 (header to set the scale)
 
 **What happens**
-1. 1. randomly generates a first generation
-1. 2. listen to the generation, record data from headset 
+1 randomly generates a first generation
+1 listen to the generation, record data from headset 
 1. 3. parses data into 32 separate things for each of the individual songs
 1. 4. gets a fitness value for each of the individual songs 
 1. 5. send the fitness values to the genetic algorithm
