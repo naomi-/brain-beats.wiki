@@ -8,7 +8,14 @@ Welcome to the csf-2016 wiki!
 * other/undecided/both (Chris, Wyatt) 
 * website at the end, to show off =) (Kai, Naomi, Topher)
 
-## Genetic Algorithm 
+## Genetic Algorithm that makes music
+We've divided the work up into 4 different sections:
+* the genetic algorithm
+* converting bit strings from the genetic algorithm into music (using midi)
+* getting info from the muse device and converting it into a fitness value for the genetic algorithm
+* the user interface for the whole thing
+
+Further notes on what we're doing:
 * how to select fitness (measure brain waves (muse), convert to a fitness value)
 * genetic algorithm outputs binary strings (fixed size)
 * an interface that translates from our representation of a note and a length to midi format
