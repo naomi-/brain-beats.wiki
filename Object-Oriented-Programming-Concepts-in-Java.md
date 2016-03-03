@@ -74,7 +74,7 @@ The interface is like a parent type for the classes that implement it. Interface
 
 > `}`
 
-##How to connect a class to an interface:##
+**How to connect a class to an interface:**
 * Declare that the class "implements" the interface.
 * Implement each of the interface's methods in the class.
 
