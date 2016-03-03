@@ -46,10 +46,10 @@ Polymorphism is "the ability of an object to take on many forms." (http://www.tu
 
 Let's look at an example:
 
->       `public interface Student{}`
->      `public class IntelligentLifeForm{}`
->      `public class Elf extends IntelligentLifeForm{}`
->      `public class ElfStudent extends Elf implements Student{}`
+>       public interface Student{}
+>       public class IntelligentLifeForm{}
+>       public class Elf extends IntelligentLifeForm{}
+>       public class ElfStudent extends Elf implements Student{}
 
 So the Elf class is polymorphic, because it can pass multiple IS-A tests.
 
