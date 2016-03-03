@@ -13,8 +13,22 @@ We've divided the work up into 4 different sections:
 * the genetic algorithm
 * converting bit strings from the genetic algorithm into music (using midi)
 * getting info from the muse device and converting it into a fitness value for the genetic algorithm
-* the user interface for the whole thing 
-* Save generations for later use, write output files (brain data).
+* the user interface for the whole thing (we could have something that prints out the data (song, fitness value)) and maybe something to visualize it? (or something that would allow for adjustments (to the goals/fitness values, key, parameters for genetic algorithms)
+
+population size = 32
+individual = 389 bits (16 sixteenth notes * 6 bits per note * 4 measures) + 5 (header to set the scale)
+
+**What happens**
+1. randomly generates a first generation
+2. listen to the generation, record data from headset 
+3. parses data into 32 separate things for each of the individual songs
+4. gets a fitness value for each of the individual songs 
+5. send the fitness values to the genetic algorithm
+6. genetic algorithm uses fitness values to create a new generation (higher fitness gives higher chance of being selected)
+7. do it again and again and again
+
+8. We will do this process once for beta waves (associated with focus) and once for delta waves (associated with sleep and meditation), and compare the results.
+
 
 Further notes on what we're doing:
 * how to select fitness (measure brain waves (muse), convert to a fitness value)
