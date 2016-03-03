@@ -30,7 +30,7 @@ Welcome to the csf-2016 wiki!
 * We will do this process once for beta waves (associated with focus) and once for delta waves (associated with sleep and meditation), and compare the results.
 
 
-Further notes on what we're doing:
+**Further notes on what we're doing:**
 * how to select fitness (measure brain waves (muse), convert to a fitness value)
 * genetic algorithm outputs binary strings (fixed size)
 * an interface that translates from our representation of a note and a length to midi format
