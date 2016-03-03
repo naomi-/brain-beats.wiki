@@ -20,12 +20,12 @@ individual = 389 bits (16 sixteenth notes * 6 bits per note * 4 measures) + 5 (h
 
 **What happens**
 1. randomly generates a first generation
-2. listen to the generation, record data from headset 
-3. parses data into 32 separate things for each of the individual songs
-4. gets a fitness value for each of the individual songs 
-5. send the fitness values to the genetic algorithm
-6. genetic algorithm uses fitness values to create a new generation (higher fitness gives higher chance of being selected)
-7. do it again and again and again
+1. listen to the generation, record data from headset 
+1. parses data into 32 separate things for each of the individual songs
+1. gets a fitness value for each of the individual songs 
+1. send the fitness values to the genetic algorithm
+1. genetic algorithm uses fitness values to create a new generation (higher fitness gives higher chance of being selected)
+1. do it again and again and again
 
 8. We will do this process once for beta waves (associated with focus) and once for delta waves (associated with sleep and meditation), and compare the results.
 
