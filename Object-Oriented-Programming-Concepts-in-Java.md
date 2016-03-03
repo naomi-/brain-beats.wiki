@@ -44,15 +44,26 @@ Notes about polymorphism go here.
 
 ## Interfaces
 
-An interface is a construct that represents a common supertype between several classes without code sharing. Classes can be treated similarly using interfacing. It looks like a class but contains method headers without bodies. The class promises to provide implementations of all the methods found in the interface. Classes that implement an interface form an **"is a" relationship**. An interface allows for polymorphic code to be written since it will handle objects from any class that implements it. 
-Interfaces are good to use when no code is shared between classes (normally you might want to use a superclass). 
+An interface is a construct that represents a common supertype between several classes without code sharing. Classes can be treated similarly using interfacing. It looks like a class but contains method headers without bodies. The methods of an interface are called **abstract methods** because only their name, type, and protection level are declared. We don't specify how they will be implemented.
+
+The class promises to provide implementations of all the methods found in the interface. Classes that implement an interface form an **"is a" relationship**. An interface allows for polymorphic code to be written since it will handle objects from any class that implements it. Interfaces are good to use when no code is shared between classes (normally you might want to use a superclass).  
 
 **Examples:**
 * In real life: certification. For someone to be certified, they must demonstrate certain abilities of that profession. Employers can hire someone and know that they will be able to perform those duties. 
 * A `Rectangle` class might implement a `Comparable` interface to indicate that `Rectangle` objects can be compared.
 
 **How To Create An Interface**
+* Create a new file with the same name as the interface's name.
+* Make a header like you would for a new `class` but type `interface` instead of `class`.
+* Inside the interface, write headers for each method that you want to include. 
+* Instead of using `{}` after your method header, place a `;` instead.
 
+`public interface <name> {`
+    `// Example of format:`
+    `public <type> <name> (<type> <name>, ... ,<type> name);`
+    `// Example:`
+    `public double getSize();
+`}`
  
 
 ## Protection levels (when and why to use different levels):
