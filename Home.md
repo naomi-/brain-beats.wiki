@@ -9,12 +9,13 @@ Welcome to the csf-2016 wiki!
 * website at the end, to show off =) (Kai, Naomi, Topher)
 
 ## Genetic Algorithm that makes music
-We've divided the work up into 4 different sections:
+**We've divided the work up into 4 different sections:**
 * the genetic algorithm
 * converting bit strings from the genetic algorithm into music (using midi)
 * getting info from the muse device and converting it into a fitness value for the genetic algorithm
 * the user interface for the whole thing (if we have time?) (we could have something that prints out the data (song, fitness value)) and maybe something to visualize it? (or something that would allow for adjustments (to the goals/fitness values, key, parameters for genetic algorithms)
 
+**Important**
 * population size = 32
 * individual = 389 bits (16 sixteenth notes * 6 bits per note * 4 measures) + 5 (header to set the scale)
 
