@@ -13,7 +13,8 @@ We've divided the work up into 4 different sections:
 * the genetic algorithm
 * converting bit strings from the genetic algorithm into music (using midi)
 * getting info from the muse device and converting it into a fitness value for the genetic algorithm
-* the user interface for the whole thing
+* the user interface for the whole thing 
+* Save generations for later use, write output files (brain data).
 
 Further notes on what we're doing:
 * how to select fitness (measure brain waves (muse), convert to a fitness value)
