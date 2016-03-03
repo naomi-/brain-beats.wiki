@@ -53,10 +53,10 @@ Let's look at an example:
 
 So the Elf class is polymorphic, because it can pass multiple IS-A tests.
 
-An ElfStudent IS-A ElfStudent
-An ElfStudent IS-A Elf
-An Elf IS-A IntelligentLifeForm
-An Elf IS-A Student
+* An ElfStudent IS-A ElfStudent
+* An ElfStudent IS-A Elf
+* An Elf IS-A IntelligentLifeForm
+* An Elf IS-A Student
 
 Any class that can pass more than one IS-A test is polymorphic.
 
