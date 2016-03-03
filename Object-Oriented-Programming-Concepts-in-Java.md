@@ -58,12 +58,12 @@ The class promises to provide implementations of all the methods found in the in
 * Inside the interface, write headers for each method that you want to include. 
 * Instead of using `{}` after your method header, place a `;` instead.
 
-`public interface <name> {`
-    `// Example of format:`
-    `public <type> <name> (<type> <name>, ... ,<type> name);`
-    `// Example:`
-    `public double getSize();
-`}`
+> public interface <name> {
+>     // Example of format:
+>     public <type> <name> (<type> <name>, ... ,<type> name);
+>     // Example:
+>     public double getSize();
+> }
  
 
 ## Protection levels (when and why to use different levels):
