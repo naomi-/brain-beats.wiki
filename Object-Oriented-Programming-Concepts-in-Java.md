@@ -42,7 +42,28 @@ The syntax for this would be:
 
 ## Polymorphism
 
-Notes about polymorphism go here.
+Polymorphism is "the ability of an object to take on many forms." (http://www.tutorialspoint.com/java/java_polymorphism.htm). 
+
+Let's look at an example:
+
+public interface Student{}
+public class IntelligentLifeForm{}
+public class Elf extends IntelligentLifeForm{}
+public class ElfStudent extends Elf implements Student{}
+
+So the Elf class is polymorphic, because it can pass multiple IS-A tests.
+
+An ElfStudent IS-A ElfStudent
+An ElfStudent IS-A Elf
+An Elf IS-A IntelligentLifeForm
+An Elf IS-A Student
+
+Any class that can pass more than one IS-A test is polymorphic.
+
+**method overloading** is another type of polymorphism. This is when two methods are named the same thing, but take in different parameters (of different type or number). This way, if a method is called with one set of parameters vs. another, we can respond appropriately. 
+
+A relevant concept in polymorphism is **overriding methods**.
+This is where a child class can override a method that is in its parent.  
 
 ## Interfaces
 
