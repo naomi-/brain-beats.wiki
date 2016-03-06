@@ -23,3 +23,5 @@
 * Like iTunes: with some sort of playback + being able to see "songs" displayed.
 * Adjustments? 
 * Make new file. Save prompt/window. File writing. (Basic stuff).
+* Click for new generation  
+* Pause/play
