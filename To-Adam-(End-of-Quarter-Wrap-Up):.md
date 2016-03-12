@@ -1,10 +1,11 @@
 1) TEAM MEMBERS ALONG WITH THE CONTRIBUTION OF EACH TEAM MEMBER AND THE AMOUNT OF TIME SPENT BY EACH MEMBER.
-Ben 
-Naomi 
-Stanley
-Wyatt 
-Charlie 
-Matt Campbell
+
+* Ben 
+* Naomi 
+* Stanley
+* Wyatt 
+* Charlie 
+* Matt Campbell
 
 2) WHAT WAS THE PROJECT?
 
