@@ -23,7 +23,19 @@ How it works (basically):
 
 **3) HOW FAR DID YOU GET ON THE PROJECT?**
 
+Completed:
+* Music playback
+* Gathering brainwave information from the 'Muse' package
+* Parsing generated information and generating fitness values from it
+* Genetic algorithm / creating new generations based on given fitness values
+
+Not completed:
+* Running through several generations to observe how the music evolves
+* Save/load generation information so you don't have to restart from random data each time you execute the program
+
 **4) WHAT SHOULD I LOOK AT TO UNDERSTAND YOUR WORK AND/OR HOW DO I RUN YOUR PROGRAM?**
+
+As of now the program as a whole will not function without the Muse headset and software package installed on your machine.  We'll have to do a demo in person to show it off.  Though the code base should be relatively easy to understand and follow.
 
 **5) HOW WAS THE EXPERIENCE?**
 
