@@ -1,11 +1,11 @@
 **1) TEAM MEMBERS ALONG WITH THE CONTRIBUTION OF EACH TEAM MEMBER AND THE AMOUNT OF TIME SPENT BY EACH MEMBER.**
 
-* Ben 
-* Naomi 
-* Stanley
+* Matt Campbell - Genetic algorithm code.  Bulk of CSV parsing code
+* Stanley - All code for interacting with the Muse.  Code to tie together muse logs with genetic algorithm and music playback
+* Naomi - bulk of binary to MIDI conversion code.  Set up the wiki and github
+* Ben - MIDI playback, helped with format for converting binary data to musical information, modified binary->MIDI code to allow for different keys, minor help with CSV parsing
 * Wyatt 
 * Charlie 
-* Matt Campbell
 
 **2) WHAT WAS THE PROJECT?**
 
