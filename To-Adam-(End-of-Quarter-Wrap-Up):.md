@@ -5,7 +5,7 @@
 * Naomi - bulk of binary to MIDI conversion code.  Set up the wiki and github
 * Ben - MIDI playback, helped with format for converting binary data to musical information, modified binary->MIDI code to allow for different keys, minor help with CSV parsing
 * Wyatt 
-* Charlie 
+* Charlie - Developed the GUI using Swing and AWT before realizing that we didn't actually need any UI, learned about action/event listeners & file output in Java, contributed greatly to the Object Oriented Programming Concepts in Java wiki page, researched genetic algorithms and interfaces, absorbed new information and experiences, asked a lot of questions, took a lot of notes, and provided moral support to anyone needing it.
 
 **2) WHAT WAS THE PROJECT?**
 
